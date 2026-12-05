@@ -1,5 +1,5 @@
 # GTA VI Review Sentiment Classifier (NLP Semester Project)
-
+Name: Haider Faraz
 Multiclass text classification: Negative / Neutral / Positive.
 
 - Dataset: GTA VI user reviews from Metacritic (PlayStation 5 and Xbox Series X), file reviews.csv
@@ -11,4 +11,4 @@ Multiclass text classification: Negative / Neutral / Positive.
 
 Run locally: pip install -r requirements.txt, then streamlit run app.py
 
-Deployed app: PASTE YOUR STREAMLIT LINK HERE
+Deployed app: (https://gta-6-nlp-xawllcrx9mgtzxrhkpfpue.streamlit.app/)
